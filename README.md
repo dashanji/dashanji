@@ -2,7 +2,6 @@
 
 ### Hi there 👋
 
-- 🔭 I’m currently working on ISCAS
+- 🔭 I’m currently working at home
 - 🌱 I’m currently learning Intel-SGX and gdev(open gpu driver)
-- 📫 How to reach me: 295957410@qq.com
 
